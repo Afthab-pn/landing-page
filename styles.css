@@ -65,6 +65,7 @@ a:hover{
 }
 
 /*Hero styling*/
+
 .hero-wrapper{
     
     display: flex;
@@ -115,9 +116,9 @@ a:hover{
 }
 
 /*Info styling*/
+
 .info-wrapper
-{
-    
+{   
    text-align: center;
    padding:20px 0;
 }
@@ -127,23 +128,38 @@ a:hover{
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 20px;
 }
 .box-container{
     display: flex;
     flex-direction: column;
     align-items: center;
-    border: black solid;
+    width: 150px;
+    color: grey;
 }
 
-.info-text{
-    width: 150px;
+.info-heading 
+{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
 }
 
 .box{
 
-    max-width: 100px;
-    height: 100px;
-    border: solid 2px #3882F6;
-    
+    width: 150px;
+    height: 150px;
+    border: solid 4px #3882F6;
+    border-radius: 10px;
+}
 
+/*Quote section*/
+
+.quote-container{
+    background-color:  #E5E7EB;
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    padding:100px 0;
 }
