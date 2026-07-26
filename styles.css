@@ -163,3 +163,19 @@ a:hover{
     font-style: italic;
     padding:100px 0;
 }
+
+.quote-wrapper{
+    max-width: 900px;
+}
+
+.quote-fig{
+    display: flex;
+    flex-direction: column;
+}
+
+.quote-cap{
+    font-size: 30px;
+    font-weight: bold;
+    align-self: flex-end;
+    
+}
