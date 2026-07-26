@@ -179,3 +179,18 @@ a:hover{
     align-self: flex-end;
     
 }
+
+/*CTA styling */ 
+
+.cta-container{
+    padding: 100px 30px; 
+}
+
+.cta-wrapper{
+    padding: 50px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
